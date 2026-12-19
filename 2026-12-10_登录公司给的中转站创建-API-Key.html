@@ -1,0 +1,447 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>登录公司给的中转站创建 API Key | 柒柒の窝</title><meta name="author" content="樱缘柒柒"><meta name="copyright" content="樱缘柒柒"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="点击这里查看  ——  开始之前必读！！！">
+<meta property="og:type" content="article">
+<meta property="og:title" content="登录公司给的中转站创建 API Key">
+<meta property="og:url" content="http://10.77.77.2/2026-12-10_%E7%99%BB%E5%BD%95%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99%E5%88%9B%E5%BB%BA-API-Key.html">
+<meta property="og:site_name" content="柒柒の窝">
+<meta property="og:description" content="点击这里查看  ——  开始之前必读！！！">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://10.77.77.2/img/cover-ruins.jpg">
+<meta property="article:published_time" content="2026-12-10T15:05:36.000Z">
+<meta property="article:modified_time" content="2026-12-19T02:07:40.530Z">
+<meta property="article:author" content="樱缘柒柒">
+<meta property="article:tag" content="blog">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://10.77.77.2/img/cover-ruins.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "登录公司给的中转站创建 API Key",
+  "url": "http://10.77.77.2/2026-12-10_%E7%99%BB%E5%BD%95%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99%E5%88%9B%E5%BB%BA-API-Key.html",
+  "image": "http://10.77.77.2/img/cover-ruins.jpg",
+  "datePublished": "2026-12-10T15:05:36.000Z",
+  "dateModified": "2026-12-19T02:07:40.530Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "樱缘柒柒",
+      "url": "http://10.77.77.2"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.jpg"><link rel="canonical" href="http://10.77.77.2/2026-12-10_%E7%99%BB%E5%BD%95%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99%E5%88%9B%E5%BB%BA-API-Key.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.5.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.7/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":true,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '登录公司给的中转站创建 API Key',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 5.4.2"></head><body><script>window.paceOptions = {
+  restartOnPushState: false
+}
+
+btf.addGlobalFn('pjaxSend', () => {
+  Pace.restart()
+}, 'pace_restart')
+
+</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pace-js@1.2.4/themes/blue/pace-theme-minimal.min.css"/><script src="https://cdn.jsdelivr.net/npm/pace-js@1.2.4/pace.min.js"></script><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.png);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/se77-data/avatar/se77_avatar_1_1024x1024.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">122</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">67</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">40</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/album/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/message/"><i class="fa-fw fas fa-comments"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/self-talking/"><i class="fa-fw fas fa-pen-to-square"></i><span> 碎碎念</span></a></div><div class="menus_item"><a class="site-page" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/cover-ruins.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/site-logo.png" alt="Logo"></a><a class="nav-page-title" href="/"><span class="site-name">登录公司给的中转站创建 API Key</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 主页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/album/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/message/"><i class="fa-fw fas fa-comments"></i><span> 留言板</span></a></div><div class="menus_item"><a class="site-page" href="/self-talking/"><i class="fa-fw fas fa-pen-to-square"></i><span> 碎碎念</span></a></div><div class="menus_item"><a class="site-page" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">登录公司给的中转站创建 API Key</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-10T15:05:36.000Z" title="发表于 2026-12-10 23:05:36">2026-12-10</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-19T02:07:40.530Z" title="更新于 2026-12-19 10:07:40">2026-12-19</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%9C%AA%E5%88%86%E7%B1%BB/">未分类</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>1分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h1 id="点击这里查看-开始之前必读"><a class="markdownIt-Anchor" href="#点击这里查看-开始之前必读"></a> <a href="./2026-12-10_req.html">点击这里查看  ——  开始之前必读！！！</a></h1>
+<span id="more"></span>
+<hr />
+<h1 id="微信联系管理员开一个中转站账号"><a class="markdownIt-Anchor" href="#微信联系管理员开一个中转站账号"></a> 微信联系管理员开一个中转站账号</h1>
+<p>这个中转站仅公司内部使用，不开放公开注册，</p>
+<p>还没有账号的情况下，先在微信里给 袁观杰 发消息，</p>
+<p>把你打算用来作为登录用户名的邮箱发出来，给你开一个账号，</p>
+<p>然后会在开好账号之后给你发送密码，建议在登录后自行修改密码，</p>
+<p>本文中以 <code>example@abc.com</code> 为示例账号来演示，</p>
+<h1 id="登录中转站"><a class="markdownIt-Anchor" href="#登录中转站"></a> 登录中转站</h1>
+<p><a target="_blank" rel="noopener" href="http://47.115.222.245:12345/login">点击这里，在新标签页打开中转站登录页面</a></p>
+<p>输入 <strong>你给的邮箱号</strong> ，和 <strong>给你的初始密码</strong> ，然后点击登录，</p>
+<p><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235355236.png" alt="image-20261210234358974" /></p>
+<h1 id="创建-api-key"><a class="markdownIt-Anchor" href="#创建-api-key"></a> 创建 API Key</h1>
+<p>先点左侧 <strong>API 密钥</strong> ，再点这个页面里的 <strong>创建密钥</strong> ，</p>
+<p><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235353129.png" alt="image-20261210234332103" /></p>
+<p>在出现的弹窗里面：</p>
+<ol>
+<li>随便输入一个密钥名称（随便，不影响使用，这里cc表示 claude code）</li>
+<li><strong>厂商</strong> 选择 <strong>OpenAI</strong></li>
+<li>点一下 <strong>分组</strong> 选项栏，展开它</li>
+<li>展开项目里面选择 <strong>企业API</strong></li>
+<li>点击 <strong>创建</strong> 按钮</li>
+</ol>
+<p><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235351670.png" alt="image-20261210234619700" /></p>
+<p><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235350151.png" alt="image-20261210234952343" /></p>
+<h1 id="复制并暂时记录下-api-key"><a class="markdownIt-Anchor" href="#复制并暂时记录下-api-key"></a> 复制并暂时记录下 API Key</h1>
+<p>最后点一下新建出来的 API 密钥 旁边的 剪贴板图标 <img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235126698.png" alt="image-20261210235038407" /> ，</p>
+<p>就能把 API Key 复制出来，</p>
+<p>然后我们可以打开一个记事本暂时把它粘贴下来记录一下，方便等下用，</p>
+<p><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/imgbed/se77-blog-site/20261210235348394.png" alt="image-20261210235236782" /></p>
+<h1 id="回到从刚连上-vpn-开始到成功跑起一个-workspace"><a class="markdownIt-Anchor" href="#回到从刚连上-vpn-开始到成功跑起一个-workspace"></a> 回到“从刚连上 VPN 开始，到成功跑起一个 workspace”</h1>
+<p><a href="2026-12-11_%E4%BB%8E%E5%88%9A%E8%BF%9E%E4%B8%8A-VPN-%E5%BC%80%E5%A7%8B%EF%BC%8C%E5%88%B0%E6%88%90%E5%8A%9F%E8%B7%91%E8%B5%B7%E4%B8%80%E4%B8%AA-workspace.html">点击这里回到 “从刚连上 VPN 开始，到成功跑起一个 workspace”</a></p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="http://10.77.77.2">樱缘柒柒</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="http://10.77.77.2/2026-12-10_%E7%99%BB%E5%BD%95%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99%E5%88%9B%E5%BB%BA-API-Key.html">http://10.77.77.2/2026-12-10_%E7%99%BB%E5%BD%95%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99%E5%88%9B%E5%BB%BA-API-Key.html</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="http://10.77.77.2" target="_blank">柒柒の窝</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/blog/">blog</a></div><div class="post-share"><div class="social-share" data-image="/img/cover-ruins.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>打赏一下，请柒柒喝杯奶茶</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat-qr.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat-qr.jpg" alt="微信"/></a><div class="post-qr-code-desc">微信</div></li><li class="reward-item"><a href="/img/alipay-qr.jpg" target="_blank"><img class="post-qr-code-img" src="/img/alipay-qr.jpg" alt="支付宝"/></a><div class="post-qr-code-desc">支付宝</div></li></ul></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/2026-12-11_%E6%B3%A8%E5%86%8C%E7%94%B3%E8%AF%B7-GitLab-%E8%B4%A6%E5%8F%B7.html" title="注册申请 GitLab 账号"><img class="cover" src="/img/cover-sakura.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">注册申请 GitLab 账号</div></div><div class="info-2"><div class="info-item-1"> 点击这里查看  ——  开始之前必读！！！    注册申请 GitLab 账号 点击这里打开位于VPN内网的 GitLab 网站的 账户注册 页面 填好这里面 5 个输入框的所需信息， 注意，后续登录可以通过两种方式来登录，都支持：  用户名 + 密码 电子邮件地址 + 密码  输入好 5 项信息后点击继续，然后微信里给袁观杰发消息，说： 1gitlab批准一下新用户注册，我的电子邮箱是 ……  你要发邮箱地址而不是用户名， 因为管理员后台只能直接看到邮箱，想要看到用户名需要多操作几下，  然后到注册到这里就结束了，之后需要等管理员审批通过，   </div></div></div></a><a class="pagination-related" href="/2026-12-10_%E9%80%9A%E8%BF%87%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%96%87%E4%BB%B6%E5%AE%89%E8%A3%85-Claude-Code-%E5%B9%B6%E9%85%8D%E7%BD%AE%E5%A5%BD%E6%8E%A5%E5%85%A5%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99.html" title="通过二进制文件安装 Claude Code 并配置好接入公司给的中转站"><img class="cover" src="/img/cover-bronya.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">通过二进制文件安装 Claude Code 并配置好接入公司给的中转站</div></div><div class="info-2"><div class="info-item-1"> 点击这里查看  ——  开始之前必读！！！  本文中所使用的安装方式是 使用二进制文件安装 ，以此避免必须连接外网才能完成安装的限制。     下载相关文件 点击这里下载 claude.exe 点击这里下载 Claude辅助安装脚本 auto-install-claude-to-user.bat  通过辅助脚本完成 Claude 安装  一点准备工作 先准备好 API Key，等下脚本运行会需要，它会自动用你输入的key做好配置， 你可以把刚刚那个用来暂存 Key 的记事本打开，然后重新复制一下，   或者是去中转站的 API 密钥 页面重新复制，都可以，    通过辅助脚本完成安装 拖动 claude 应用程序文件，拖到 auto-install-claude-to-user 上面， 此时会显示 “用 auto-install-claude-to-user 打开” ，然后松开鼠标，  正常来说，脚本会提示粘贴 API Key， 通常，在这里面点击一下鼠标右键就能完成粘贴了，然后按下回车Enter键，  如果没有粘贴成功可以再试试 Ctrl + V，然后按下回车Enter键， ...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2026-12-11_%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%BB%99-Agent-%E7%94%A8%E7%9A%84-GitLab-API-TOKEN-%E5%B9%B6%E5%AE%8C%E6%88%90-Git-SSH-%E9%85%8D%E7%BD%AE.html" title="创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置"><img class="cover" src="/img/cover-ruins.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-11</div><div class="info-item-2">创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置</div></div><div class="info-2"><div class="info-item-1"> 点击这里查看  ——  开始之前必读！！！    打开 Orca 给 Agent 发个任务 在开始后面的 GitLab 操作之前，先给Agent派个活儿，  双击打开 Orca ，如果有类似这种的弹窗可以关掉，   新建一个代理会话（打开一个新会话）   发送提示词 复制下面的提示词：  如果不是通过 https 访问的，就需要手动拖选复制，不能一键复制  12帮我创建好一个空的 &quot;C:\secret\gitlab-full-access-token.txt&quot; ，等下我会填入一个 GitLab API TOKEN。 粘贴发送，然后先不管它，我们进行后面的操作。   去 GitLab 创建一个全权限 API TOKEN 点击这里打开位于VPN内网的 GitLab 网站 完成登录后，点击右上角头像位置，点击 **“偏好设置” **， 后面根据红框依次点击完成操作，        通过 Agent 完成 ssh key 创建和配置  先保存好 GitLab API Token 然后重新打开 Orca 看看它创建好了没有，没报错的话，就可以直接点击这个蓝字然后打开文...</div></div></div></a><a class="pagination-related" href="/2026-12-10_%E9%80%9A%E8%BF%87%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%96%87%E4%BB%B6%E5%AE%89%E8%A3%85-Claude-Code-%E5%B9%B6%E9%85%8D%E7%BD%AE%E5%A5%BD%E6%8E%A5%E5%85%A5%E5%85%AC%E5%8F%B8%E7%BB%99%E7%9A%84%E4%B8%AD%E8%BD%AC%E7%AB%99.html" title="通过二进制文件安装 Claude Code 并配置好接入公司给的中转站"><img class="cover" src="/img/cover-bronya.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-10</div><div class="info-item-2">通过二进制文件安装 Claude Code 并配置好接入公司给的中转站</div></div><div class="info-2"><div class="info-item-1"> 点击这里查看  ——  开始之前必读！！！  本文中所使用的安装方式是 使用二进制文件安装 ，以此避免必须连接外网才能完成安装的限制。     下载相关文件 点击这里下载 claude.exe 点击这里下载 Claude辅助安装脚本 auto-install-claude-to-user.bat  通过辅助脚本完成 Claude 安装  一点准备工作 先准备好 API Key，等下脚本运行会需要，它会自动用你输入的key做好配置， 你可以把刚刚那个用来暂存 Key 的记事本打开，然后重新复制一下，   或者是去中转站的 API 密钥 页面重新复制，都可以，    通过辅助脚本完成安装 拖动 claude 应用程序文件，拖到 auto-install-claude-to-user 上面， 此时会显示 “用 auto-install-claude-to-user 打开” ，然后松开鼠标，  正常来说，脚本会提示粘贴 API Key， 通常，在这里面点击一下鼠标右键就能完成粘贴了，然后按下回车Enter键，  如果没有粘贴成功可以再试试 Ctrl + V，然后按下回车Enter键， ...</div></div></div></a><a class="pagination-related" href="/2026-12-11_%E9%80%9A%E8%BF%87-Agent-%E5%AE%8C%E6%88%90%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1.html" title="通过 Agent 完成一些任务"><img class="cover" src="/img/cover-angel.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-11</div><div class="info-item-2">通过 Agent 完成一些任务</div></div><div class="info-2"><div class="info-item-1"> 点击这里查看  ——  开始之前必读！！！    通过 Orca 给 Agent 安装一些功能       指定记忆框架 在 Orca 打开一个新会话， 然后把下面这段提示词复制粘贴，发送给 Agent ，  这里面有不少路径，我写的时候默认是按照 C 盘来写的， 如果你C盘空间不够或者其他原因，你可以自己改一下，换到其他盘的文件夹去，注意，这些路径的要求是：  只能由数字、大小写字母、英文半角符号组成 不能有汉字、日文、韩文等非大小写英文的字符 不能有空格 不能有全角符号   123456789帮我把下述情况记入用户级 CLAUDE.md ：1. 我现在是在中国大陆网络环境2. 使用各SDK前注意检查和配置好国内加速3. 本机默认的 SDK 安装路径是 `C:\opt\sdk`    1. 当用户提出让你帮忙安装新SDK时，默认把新文件存到sdk的子目录下   2. 使用 `C:\opt\sdk\python` 、`C:\opt\sdk\java`、`C:\opt\sdk\go`、`C:\opt\sdk\rust`这样的子目录组织结构来存储和安装各SDK4. 本机默认的仓库路...</div></div></div></a><a class="pagination-related" href="/2025-02-27_%E5%AD%A6%E4%B9%A0verilog-%E9%80%9A%E8%BF%87Deepseek-r1.html" title="学习verilog 通过Deepseek-r1"><img class="cover" src="/img/cover-saber.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-02-27</div><div class="info-item-2">学习verilog 通过Deepseek-r1</div></div><div class="info-2"><div class="info-item-1"> 问：概述Verilog语法，  点击以控制展缩   Verilog 是一种硬件描述语言（HDL），主要用于数字电路设计和仿真。以下是其核心语法要素的概述：   1. 模块（Module）   基本结构：Verilog 设计的基本单元，表示一个功能模块。 123456module ModuleName (    input  PortA,      // 输入端口    output PortB       // 输出端口);    // 内部逻辑endmodule     2. 数据类型  线网（Wire）：表示物理连线，默认值为 z（高阻态）。12wire a;          // 单比特连线wire [7:0] bus;  // 8比特总线  寄存器（Reg）：表示存储单元，默认值为 x（未知值）。12reg b;           // 单比特寄存器reg [3:0] data;  // 4比特寄存器（向量）  参数（Parameter）：常量，用于配置模块。12parameter WIDTH = 8;     // 可被外部修改localparam DEPTH =...</div></div></div></a><a class="pagination-related" href="/2026-12-10_%E5%AE%89%E8%A3%85-WireGuard-%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%8E%A5%E5%85%A5.html" title="安装 WireGuard 与配置接入"><img class="cover" src="/img/cover-saber.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-10</div><div class="info-item-2">安装 WireGuard 与配置接入</div></div><div class="info-2"><div class="info-item-1">点击这里查看  ——  开始之前必读！！！ 这篇文档暂时没有视频演示，如果有问题，群聊或者私聊，发问题截图给我。    准备工作阶段   先下载资源 解压    下载 WireGuard 客户端程序 点击这里下载  wireguard-amd64-1.1.1.msi  下载 WireGuard 配置文件数据包 打开我们的 “……沟通群” ，搜索聊天记录，搜 conf ， 找到 gen_confs.zip （如果显示没下载/需要下载的，就先下载）， 然后鼠标右键点击它，点 “在文件夹中显示” ，就能找到这个文件了。    把两个文件放到一起便于后续操作 把文件随便找个地方放一起，便于后续操作，这个窗口就放这里，暂时不要关这个窗口, 在开始安装和配置那里会用到   解压配置文件数据包 gen_confs.zip     把这个能看到一堆CONF文件的窗口打开着放这里，暂时不要关这个窗口， 在导入隧道配置文件那里会用到，  开始安装和配置  安装 WireGuard 回到刚刚临时把文件放一起那个窗口， 鼠标双击打开 wireguard-amd64-1.1.1 或者 wireguard-...</div></div></div></a><a class="pagination-related" href="/2025-03-09_Windows%E4%B8%8B%E5%AE%89%E8%A3%85%E5%92%8C%E7%A0%B4%E8%A7%A3Navicat16.html" title="Windows下安装和破解Navicat16"><img class="cover" src="/img/cover-bronya.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-03-09</div><div class="info-item-2">Windows下安装和破解Navicat16</div></div><div class="info-2"><div class="info-item-1">摘要内容（替换成本文的）  正文内容（替换成本文的） </div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="gitalk-container"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="https://sharing-buffer.oss-cn-hangzhou.aliyuncs.com/se77-data/avatar/se77_avatar_1_1024x1024.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">樱缘柒柒</div><div class="author-info-description">唔，，一个无聊的小破站</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">122</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">67</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">40</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/sayurinana"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/sayurinana" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="mailto:sayurinana@163.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a><a class="social-icon" href="https://space.bilibili.com/234561771" target="_blank" title="BiliBili"><i class="fab fa-bilibili" style="color: #fb7299;"></i></a></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%82%B9%E5%87%BB%E8%BF%99%E9%87%8C%E6%9F%A5%E7%9C%8B-%E5%BC%80%E5%A7%8B%E4%B9%8B%E5%89%8D%E5%BF%85%E8%AF%BB"><span class="toc-number">1.</span> <span class="toc-text"> 点击这里查看  ——  开始之前必读！！！</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%BE%AE%E4%BF%A1%E8%81%94%E7%B3%BB%E7%AE%A1%E7%90%86%E5%91%98%E5%BC%80%E4%B8%80%E4%B8%AA%E4%B8%AD%E8%BD%AC%E7%AB%99%E8%B4%A6%E5%8F%B7"><span class="toc-number">2.</span> <span class="toc-text"> 微信联系管理员开一个中转站账号</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%99%BB%E5%BD%95%E4%B8%AD%E8%BD%AC%E7%AB%99"><span class="toc-number">3.</span> <span class="toc-text"> 登录中转站</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%88%9B%E5%BB%BA-api-key"><span class="toc-number">4.</span> <span class="toc-text"> 创建 API Key</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%A4%8D%E5%88%B6%E5%B9%B6%E6%9A%82%E6%97%B6%E8%AE%B0%E5%BD%95%E4%B8%8B-api-key"><span class="toc-number">5.</span> <span class="toc-text"> 复制并暂时记录下 API Key</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%9B%9E%E5%88%B0%E4%BB%8E%E5%88%9A%E8%BF%9E%E4%B8%8A-vpn-%E5%BC%80%E5%A7%8B%E5%88%B0%E6%88%90%E5%8A%9F%E8%B7%91%E8%B5%B7%E4%B8%80%E4%B8%AA-workspace"><span class="toc-number">6.</span> <span class="toc-text"> 回到“从刚连上 VPN 开始，到成功跑起一个 workspace”</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026-12-12_vpn-register-sheet.html" title="VPN 登记表"><img src="/img/cover-angel.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="VPN 登记表"/></a><div class="content"><a class="title" href="/2026-12-12_vpn-register-sheet.html" title="VPN 登记表">VPN 登记表</a><time datetime="2026-12-12T08:58:26.000Z" title="发表于 2026-12-12 16:58:26">2026-12-12</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026-12-11_%E9%80%9A%E8%BF%87-Agent-%E6%8B%89%E5%8F%96%E4%B8%80%E4%B8%AA-workspace-%E5%B9%B6%E6%8A%8A%E5%AE%83%E8%B7%91%E8%B5%B7%E6%9D%A5.html" title="通过 Agent 拉取一个 workspace 并把它跑起来"><img src="/img/cover-sakura.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="通过 Agent 拉取一个 workspace 并把它跑起来"/></a><div class="content"><a class="title" href="/2026-12-11_%E9%80%9A%E8%BF%87-Agent-%E6%8B%89%E5%8F%96%E4%B8%80%E4%B8%AA-workspace-%E5%B9%B6%E6%8A%8A%E5%AE%83%E8%B7%91%E8%B5%B7%E6%9D%A5.html" title="通过 Agent 拉取一个 workspace 并把它跑起来">通过 Agent 拉取一个 workspace 并把它跑起来</a><time datetime="2026-12-10T20:01:27.000Z" title="发表于 2026-12-11 04:01:27">2026-12-11</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026-12-11_%E4%BB%8E%E5%88%9A%E8%BF%9E%E4%B8%8A-VPN-%E5%BC%80%E5%A7%8B%EF%BC%8C%E5%88%B0%E6%88%90%E5%8A%9F%E8%B7%91%E8%B5%B7%E4%B8%80%E4%B8%AA-workspace.html" title="从刚连上 VPN 开始，到成功跑起一个 workspace"><img src="/img/cover-saber.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="从刚连上 VPN 开始，到成功跑起一个 workspace"/></a><div class="content"><a class="title" href="/2026-12-11_%E4%BB%8E%E5%88%9A%E8%BF%9E%E4%B8%8A-VPN-%E5%BC%80%E5%A7%8B%EF%BC%8C%E5%88%B0%E6%88%90%E5%8A%9F%E8%B7%91%E8%B5%B7%E4%B8%80%E4%B8%AA-workspace.html" title="从刚连上 VPN 开始，到成功跑起一个 workspace">从刚连上 VPN 开始，到成功跑起一个 workspace</a><time datetime="2026-12-10T19:22:51.000Z" title="发表于 2026-12-11 03:22:51">2026-12-11</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026-12-11_%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%BB%99-Agent-%E7%94%A8%E7%9A%84-GitLab-API-TOKEN-%E5%B9%B6%E5%AE%8C%E6%88%90-Git-SSH-%E9%85%8D%E7%BD%AE.html" title="创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置"><img src="/img/cover-ruins.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置"/></a><div class="content"><a class="title" href="/2026-12-11_%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%BB%99-Agent-%E7%94%A8%E7%9A%84-GitLab-API-TOKEN-%E5%B9%B6%E5%AE%8C%E6%88%90-Git-SSH-%E9%85%8D%E7%BD%AE.html" title="创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置">创建一个给 Agent 用的 GitLab API TOKEN 并完成 Git SSH 配置</a><time datetime="2026-12-10T18:08:08.000Z" title="发表于 2026-12-11 02:08:08">2026-12-11</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026-12-11_%E9%80%9A%E8%BF%87-Agent-%E5%AE%8C%E6%88%90%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1.html" title="通过 Agent 完成一些任务"><img src="/img/cover-angel.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="通过 Agent 完成一些任务"/></a><div class="content"><a class="title" href="/2026-12-11_%E9%80%9A%E8%BF%87-Agent-%E5%AE%8C%E6%88%90%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1.html" title="通过 Agent 完成一些任务">通过 Agent 完成一些任务</a><time datetime="2026-12-10T18:06:01.000Z" title="发表于 2026-12-11 02:06:01">2026-12-11</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2020 - 2026 By 樱缘柒柒</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 5.4.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.3</a></span></div><div class="footer_custom_text">© 版权说明：本网站所有内容均收集于互联网或自己创作，方便于网友与自己学习交流， 如有侵权，请 <a href="/message/" target="_blank">留言</a>，立即处理 <br>暂无备案号</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.3"></script><script src="/js/main.js?v=5.5.3"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.7/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"proxy":"https://vercel.prohibitorum.top/github_access_token","createIssueManually":true,"distractionFreeMode":false,"language":"zh-CN"}
+
+  const commentCount = n => {
+    const isCommentCount = document.querySelector('#post-meta .gitalk-comment-count')
+    if (isCommentCount) {
+      isCommentCount.textContent= n
+    }
+  }
+
+  const initGitalk = (el, path) => {
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGitalk = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+
+    // legacyGitalkId：站点 scripts/gitalk-legacy-id.js 注册的 helper，
+    // 沿用旧站 amazing 的评论 id 算法，使历史评论不丢失。
+    const legacyId = 'd2d2df5eb087d015643a7857da8efd10'
+    const gitalk = new Gitalk({
+      clientID: '3da56ebfa6536d0515b0',
+      clientSecret: '638cd5e6cd30ea36c385f04da1ae0585a7d08503',
+      repo: 'Gitalk_for_sayurinana_ink',
+      owner: 'sayurinana',
+      admin: ['sayurinana'],
+      updateCountCallback: commentCount,
+      ...option,
+      id: isShuoshuo ? path : (option && option.id) || legacyId || '6117261187d9a2dfc272a32f0a986621'
+    })
+
+    gitalk.render('gitalk-container')
+  }
+
+  const loadGitalk = async(el, path) => {
+    if (typeof Gitalk === 'function') initGitalk(el, path)
+    else {
+      await btf.getCSS('https://cdn.jsdelivr.net/npm/gitalk@1.8.0/dist/gitalk.min.css')
+      await btf.getScript('https://cdn.jsdelivr.net/npm/gitalk@1.8.0/dist/gitalk.min.js')
+      initGitalk(el, path)
+    }
+  }
+
+  if (isShuoshuo) {
+    'Gitalk' === 'Gitalk'
+      ? window.shuoshuoComment = { loadComment: loadGitalk }
+      : window.loadOtherComment = loadGitalk
+    return
+  }
+
+  if ('Gitalk' === 'Gitalk' || !false) {
+    if (false) btf.loadComment(document.getElementById('gitalk-container'), loadGitalk)
+    else loadGitalk()
+  } else {
+    window.loadOtherComment = loadGitalk
+  }
+})()</script></div><script>window.newestComments = {
+  changeContent: content => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<code>.*?<\/code>/gi, '[代码]') // replace code
+    content = content.replace(/<[^>]+>/g, "") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0, 150) + '...'
+    }
+    return content
+  },
+
+  generateHtml: (array, ele) => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class="aside-list-item">'
+
+        if (true && array[i].avatar) {
+          const imgAttr = 'src'
+          const lazyloadNative = ''
+          result += `<a href="${array[i].url}" class="thumbnail"><img ${imgAttr}="${array[i].avatar}" alt="${array[i].nick}" ${lazyloadNative}></a>`
+        }
+
+        result += `<div class="content">
+        <a class="comment" href="${array[i].url}" title="${array[i].content}">${array[i].content}</a>
+        <div class="name"><span>${array[i].nick} / </span><time datetime="${array[i].date}">${btf.diffDate(array[i].date, true)}</time></div>
+        </div></div>`
+      }
+    } else {
+      result += '暂无评论'
+    }
+
+    ele.innerHTML = result
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh(ele)
+  },
+
+  newestCommentInit: (name, getComment) => {
+    const $dom = document.querySelector('#card-newest-comments .aside-list')
+    if ($dom) {
+      const data = btf.saveToLocal.get(name)
+      if (data) {
+        newestComments.generateHtml(JSON.parse(data), $dom)
+      } else {
+        getComment($dom)
+      }
+    }
+  },
+
+  run: (name, getComment) => {
+    newestComments.newestCommentInit(name, getComment)
+    btf.addGlobalFn('pjaxComplete', () => newestComments.newestCommentInit(name, getComment), name)
+  }
+}</script><script>window.addEventListener('load', () => {
+  const keyName = 'github-newest-comments'
+  const { changeContent, generateHtml, run } = window.newestComments
+
+  const findTrueUrl = (array, ele) => {
+    Promise.all(array.map(item =>
+      fetch(item.url).then(resp => resp.json()).then(data => {
+        let urlArray = data.body ? data.body.match(/(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?/ig) : []
+        if (!Array.isArray(urlArray) || urlArray.length === 0) {
+          urlArray = [`${data.html_url}`]
+        }
+        if (data.user.login === 'utterances-bot') {
+          return urlArray.pop()
+        } else {
+          return urlArray.shift()
+        }
+      })
+    )).then(res => {
+        array = array.map((i,index)=> {
+          return {
+            ...i,
+            url: res[index]
+          }
+        })
+
+        btf.saveToLocal.set(keyName, JSON.stringify(array), 10/(60*24))
+        generateHtml(array, ele)
+    });
+  }
+
+  const getComment = ele => {
+    fetch('https://api.github.com/repos/sayurinana/Gitalk_for_sayurinana_ink/issues/comments?sort=updated&direction=desc&per_page=6&page=1',{
+      "headers": {
+        Accept: 'application/vnd.github.v3.html+json'
+      }
+    })
+      .then(response => response.json())
+      .then(data => {
+        const githubArray = data.map(item => {
+          return {
+            'avatar': item.user.avatar_url,
+            'content': changeContent(item.body_html || item.body),
+            'nick': item.user.login,
+            'url': item.issue_url,
+            'date': item.updated_at
+          }
+        })
+        findTrueUrl(githubArray, ele)
+      }).catch(e => {
+        console.error(e)
+        ele.textContent= "无法获取评论，请确认相关配置是否正确"
+      })
+  }
+  run(keyName, getComment)
+})</script><div class="aplayer no-destroy" data-id="7425337956" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="false" data-order="list" data-preload="none" data-mutex="true" data-lrctype="0" data-listfolded="true" data-theme="#2980b9" data-storagename="aplayer-setting"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([href="/music/"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章…" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.3"></script></div></div></body></html>
